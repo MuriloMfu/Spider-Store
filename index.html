@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="header-content">
+            <div class="header-title">
+                <h1>Spider Store</h1>
+                <p>A melhor teia do mundo</p>
+            </div>
+            <button id="saiba-mais-btn" class="btn-saiba-mais">Saiba Mais</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Vitrine de Produtos -->
+        <section class="products-grid">
+            
+            <!-- Kit Completo -->
+            <article class="product-card">
+                <div class="product-image">
+                    <!-- Caminho da imagem: kit.jpg -->
+                    <img src="fotos spider/kit spider.jpg" alt="Kit Traje e Lançador de Teia">
+                </div>
+                <h2>Kit Completo: Traje & Lançador</h2>
+                <p class="description">O combo definitivo. Sinta a experiência completa do Homem-Aranha com tecnologia de ponta e alta resistência.</p>
+                <button class="btn-primary cta-button">Garantir Meu Kit</button>
+                <div class="product-feedback hidden"></div>
+            </article>
+
+            <!-- Traje -->
+            <article class="product-card">
+                <div class="product-image">
+                    <!-- Caminho da imagem: traje.jpg -->
+                    <img src="fotos spider/traje spider.jpg" alt="Traje do Homem-Aranha">
+                </div>
+                <h2>Traje do Homem-Aranha</h2>
+                <p class="description">Tecido autoajustável, isolamento térmico, alta mobilidade e design clássico para combate ao crime.</p>
+                <button class="btn-primary cta-button">Garantir Meu Traje</button>
+                <div class="product-feedback hidden"></div>
+            </article>
+
+            <!-- Lançador -->
+            <article class="product-card">
+                <div class="product-image">
+                    <!-- Caminho da imagem: lancador.jpg -->
+                    <img src="fotos spider/Lançador spider.jpg" alt="Lançador de Teia">
+                </div>
+                <h2>Lançador de Teia</h2>
+                <p class="description">Mecanismo de disparo de teia sintética de alta densidade, recarga rápida e precisão cirúrgica.</p>
+                <button class="btn-primary cta-button">Garantir Lançador</button>
+                <div class="product-feedback hidden"></div>
+            </article>
+
+        </section>
+
+        <!-- Formulário de Contato -->
+        <section class="contact-section">
+            <h3>Sobre e Contato</h3>
+            <p>Ficou com alguma dúvida ou deseja personalizar seu pedido? Envie uma mensagem!</p>
+            
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" required placeholder="Seu nome completo">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" required placeholder="seuemail@exemplo.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" rows="4" required placeholder="Escreva sua mensagem..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Enviar Mensagem</button>
+            </form>
+
+            <div id="feedback-message" class="feedback-message hidden"></div>
+        </section>
+    </main>
+
+    <!-- Modal Informativo -->
+    <div id="modal-saiba-mais" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn">&times;</span>
+            <h2>Sou seu amigão da vizinhança!</h2>
+            <p class="modal-message">O aluguel ficou mais caro, agradeço a ajuda de todos.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
